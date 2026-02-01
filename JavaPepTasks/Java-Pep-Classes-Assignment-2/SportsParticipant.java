@@ -1,3 +1,0 @@
-interface SportsParticipant {
-    void playSport();
-}

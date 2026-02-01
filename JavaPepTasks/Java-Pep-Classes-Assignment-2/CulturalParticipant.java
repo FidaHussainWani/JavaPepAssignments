@@ -1,3 +1,0 @@
-interface CulturalParticipant {
-    void performActivity();
-}
